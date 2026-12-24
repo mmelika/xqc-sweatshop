@@ -1,5 +1,4 @@
-# xQc Sweatshop for Claude Code · Fan edition
-
+# xQc Sweatshop for Claude Code 
 Modeled on the office from xQc’s coding streams, Sweatshop lets you watch your Claude Code sessions and subagents work in a pixel-art office. Each project gets a room. Each agent gets a desk. Click one to see what it’s doing or find out who’s waiting on you.
 
 ![Ten Claude Code agents across four project rooms in the Sweatshop demo](assets/0.png)
