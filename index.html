@@ -1,0 +1,18 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Sweatshop</title>
+<link rel=stylesheet href="/style.css">
+<header><svg viewBox="0 0 40 40" aria-hidden=true><path fill="#ffa77c" d="M5 12h5V7h20v5h5v15h-4v6h-5v-6h-3v6h-5v-6h-4v6H9v-6H5zM1 16h38v7H1z"/><path stroke="#191729" stroke-width="3" d="M13 14v7m14-7v7"/></svg><h1>Sweatshop</h1><nav id=rooms aria-label="Offices"></nav><span class=gap></span><small id=health></small></header>
+<main><div id=warning role=status></div><div id=lobby></div><div id=floors></div></main>
+<dialog id=station aria-labelledby=who>
+<div class=monitor>
+<div class=glass>
+<div class=bar><canvas id=face width=64 height=64></canvas><div class=copy><strong id=who></strong><small id=role></small></div><span id=mood></span><button id=prev aria-label="Previous desk">‹</button><button id=next aria-label="Next desk">›</button><button id=close aria-label="Close">×</button></div>
+<div id=brief></div>
+<div class=desktop><div class=feed><div id=terminal tabindex=0 aria-label="Live screen"></div><button id=jump hidden>Jump to latest ↓</button></div><aside id=side></aside></div>
+<div id=prompt></div>
+</div>
+<div class=chin><i id=led></i></div>
+</div>
+<button id=lightbox hidden aria-label="Close picture"><img alt="Picture from this agent’s screen"></button>
+<div class=neck></div><div class=foot></div>
+</dialog>
+<script src="/scene.js"></script><script src="/model.js"></script><script src="/lobby.js"></script><script src="/screen.js"></script><script src="/ui.js"></script></html>
